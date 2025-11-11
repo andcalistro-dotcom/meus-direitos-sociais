@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Falando sobre seus Direitos Sociais</title>
+<meta name="description" content="Site informativo com linguagem clara sobre direitos sociais: educação (EJA), saúde (SUS/UBS), alimentação e assistência social (CadÚnico, Bolsa Família, BPC).">
+<meta property="og:title" content="Falando sobre seus Direitos Sociais">
+<meta property="og:description" content="Informação que vira acesso. Direitos explicados de forma simples, com contatos úteis locais.">
+<meta property="og:type" content="website">
+<style>
+  :root{
+    --blue-100:#d8ecf2;
+    --blue-300:#62a7c5;
+    --green-300:#8cc069;
+    --green-600:#567b3a;
+    --yellow-300:#e8be2c;
+    --steel:#7c8a99;
+    --ink:#28303d;
+    --bg:#ffffff;
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0;padding:0;background:var(--bg);color:var(--ink);font-family:system-ui,-apple-system,Segoe UI,Roboto,Ubuntu,"Helvetica Neue",Arial,sans-serif;line-height:1.6}
+  a{color:var(--blue-300)}
+  .container{width:min(1100px,92%);margin:auto}
+  header{position:sticky;top:0;background:#fff8;border-bottom:1px solid #e7edf2;backdrop-filter:saturate(1.2) blur(6px);z-index:20}
+  .nav{display:flex;align-items:center;gap:16px;justify-content:space-between;padding:10px 0}
+  .brand{font-weight:800;letter-spacing:.2px}
+  .brand b{color:var(--blue-300)}
+  nav a{padding:8px 10px;border-radius:10px;text-decoration:none;color:var(--ink);font-weight:600}
+  nav a:hover, nav a:focus{outline:2px solid var(--blue-300)}
+  .skip{position:absolute;left:-9999px;top:auto}
+  .skip:focus{left:10px;top:10px;background:#fff;padding:6px 10px;border:2px solid var(--blue-300);z-index:1000}
+  .hero{background:linear-gradient(180deg,var(--blue-100),#fff);padding:56px 0 36px;border-bottom:1px solid #e7edf2}
+  .hero h1{font-size:clamp(28px,4vw,40px);margin:0 0 10px}
+  .hero p{max-width:800px;margin:10px 0 20px}
+  .cta{display:inline-block;background:var(--blue-300);color:white;border:none;border-radius:12px;padding:12px 18px;font-weight:700;text-decoration:none}
+  .cta:hover,.cta:focus{outline:3px solid #1e6e8b}
+  section{padding:40px 0}
+  h2{font-size:clamp(22px,3vw,30px);margin:0 0 16px}
+  .grid{display:grid;gap:16px}
+  @media(min-width:720px){ .grid.cols-2{grid-template-columns:1fr 1fr} .grid.cols-3{grid-template-columns:repeat(3,1fr)} .grid.cols-4{grid-template-columns:repeat(4,1fr)}}
+  .card{background:#fff;border:1px solid #e7edf2;border-radius:14px;padding:16px}
+  .card h3{margin:8px 0}
+  .badge{display:inline-block;background:var(--green-300);color:#0c2b14;border-radius:999px;padding:4px 10px;font-weight:700}
+  .muted{color:#4c5b6a}
+  .help{background:linear-gradient(180deg,#fff,var(--blue-100));border-top:1px solid #e7edf2;border-bottom:1px solid #e7edf2}
+  .pill{display:inline-block;border:1px solid #d8dee6;border-radius:999px;padding:6px 10px;font-weight:600}
+  .actions a{display:inline-block;margin-right:8px;margin-top:6px}
+  .toolbar{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+  .toolbar button{border:1px solid #d8dee6;background:#fff;border-radius:10px;padding:8px 10px;cursor:pointer;font-weight:600}
+  .toolbar button:focus{outline:2px solid var(--yellow-300)}
+  .notice{background:#fff3cd;border:1px solid #ffe69c;padding:10px 12px;border-radius:10px}
+  footer{padding:30px 0;border-top:1px solid #e7edf2;background:#fbfdff}
+  .chips{display:flex;flex-wrap:wrap;gap:8px}
+  .chip{background:#eef6f9;color:#0c2b2f;border:1px solid #d6e9f1;border-radius:999px;padding:6px 10px}
+  .sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+  .contrast-toggle{margin-left:auto}
+</style>
+</head>
+<body>
+<a class="skip" href="#conteudo">Pular para o conteúdo</a>
+
+<header role="banner">
+  <div class="container nav" aria-label="barra de navegação">
+    <div class="brand" aria-label="logo textual"><b>Falando</b> sobre seus Direitos Sociais</div>
+    <nav aria-label="navegação primária">
+      <a href="#direitos">Direitos</a>
+      <a href="#ajuda">Onde buscar ajuda</a>
+      <a href="#materiais">Materiais</a>
+      <a href="#duvidas">Dúvidas</a>
+      <button class="contrast-toggle" id="toggle-contrast" aria-pressed="false">Alto contraste</button>
+    </nav>
+  </div>
+</header>
+
+<main id="conteudo">
+  <section class="hero" id="inicio" aria-labelledby="hero-title">
+    <div class="container">
+      <h1 id="hero-title">Informação que vira acesso</h1>
+      <p>Este site reúne, em linguagem clara, orientações sobre <strong>educação (EJA)</strong>, <strong>saúde (SUS/UBS)</strong>, <strong>alimentação</strong> e <strong>assistência social (CadÚnico, Bolsa Família, BPC)</strong>. Nosso objetivo é aproximar você dos seus direitos.</p>
+      <a class="cta" href="#direitos">Ver direitos</a>
+      <div class="chips" style="margin-top:14px">
+        <span class="chip">Linguagem simples</span>
+        <span class="chip">Informação oficial</span>
+        <span class="chip">Acesso rápido</span>
+      </div>
+    </div>
+  </section>
+
+  <section id="porque">
+    <div class="container">
+      <h2>Por que este site existe?</h2>
+      <p class="muted">A falta de informação impede muita gente de exercer seus direitos. Aqui você encontra orientações simples e contatos úteis para pedir ajuda com segurança. <span class="badge" aria-label="ODS 1">ODS 1</span></p>
+    </div>
+  </section>
+
+  <section id="direitos" aria-labelledby="sec-direitos">
+    <div class="container">
+      <h2 id="sec-direitos">Direitos essenciais</h2>
+      <div class="toolbar" role="region" aria-label="Ferramentas">
+        <input id="q" aria-label="Buscar" placeholder="Buscar em direitos e materiais..." style="flex:1;padding:10px;border-radius:10px;border:1px solid #d8dee6">
+        <button id="btn-copy">Copiar contatos do CRAS</button>
+        <div class="notice" id="notice" hidden>Alguns links estão como “#”. Substitua pelos oficiais quando disponíveis.</div>
+      </div>
+      <div class="grid cols-4" id="cards">
+        <article class="card" data-tags="educacao eja escola estudar">
+          <h3>Educação (EJA)</h3>
+          <p>Se você tem 15+ e não concluiu os estudos, o EJA ajuda a retomar a escola. Procure a Secretaria Municipal de Educação ou a escola referência.</p>
+          <a class="pill" href="#" aria-label="MEC/EJA – editar link oficial">// EDITAR LINK: MEC/EJA</a>
+        </article>
+        <article class="card" data-tags="saude sus ubs exames vacinas">
+          <h3>Saúde (SUS/UBS)</h3>
+          <p>Toda pessoa tem direito ao SUS. Para consultas e vacinas, procure sua UBS de referência com documento e cartão SUS.</p>
+          <a class="pill" href="#" aria-label="Ministério da Saúde – SUS">// EDITAR LINK: Ministério da Saúde – SUS</a>
+        </article>
+        <article class="card" data-tags="alimentacao cesta alimentos programa">
+          <h3>Alimentação</h3>
+          <p>Procure o CRAS para saber sobre benefícios eventuais e inclusão em programas de segurança alimentar.</p>
+          <a class="pill" href="#" aria-label="Programa de segurança alimentar">// EDITAR LINK: Segurança Alimentar</a>
+        </article>
+        <article class="card" data-tags="assistencia social cadastro unico bolsa familia bpc">
+          <h3>Assistência Social</h3>
+          <p>Cadastre sua família no CadÚnico. Ele dá acesso a programas como Bolsa Família e BPC. O atendimento começa no CRAS.</p>
+          <a class="pill" href="#" aria-label="MDS – CadÚnico / Bolsa Família">// EDITAR LINK: MDS – CadÚnico</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="help" id="ajuda" aria-labelledby="sec-ajuda">
+    <div class="container">
+      <h2 id="sec-ajuda">Onde buscar ajuda (Caxias do Sul/RS)</h2>
+      <div class="grid cols-2">
+        <article class="card">
+          <h3>CRAS Leste</h3>
+          <p><strong>Endereço:</strong> Rua Júlia Gomes, 21 – Bairro Sagrada Família.</p>
+          <p><strong>Telefone:</strong> <a href="tel:+555430283955">(54) 3028-3955</a> &nbsp; <strong>WhatsApp:</strong> <a href="https://wa.me/5554984047309"> (54) 98404-7309</a></p>
+          <div class="actions">
+            <a class="pill" href="https://maps.google.com/?q=Rua%20J%C3%BAlia%20Gomes,%2021%20-%20Sagrada%20Fam%C3%ADlia%20Caxias%20do%20Sul" target="_blank" rel="noopener">Ver no mapa</a>
+            <a class="pill" href="#" aria-label="Site oficial do CRAS Leste">// EDITAR LINK: site/horários</a>
+          </div>
+        </article>
+        <article class="card">
+          <h3>UBS Jardim Eldorado</h3>
+          <p><em>Preencha com o endereço e contatos locais.</em></p>
+          <div class="actions">
+            <a class="pill" href="#" aria-label="Ligar para a UBS">Ligar</a>
+            <a class="pill" href="#" aria-label="WhatsApp da UBS">WhatsApp</a>
+            <a class="pill" href="#" aria-label="Mapa da UBS">Ver no mapa</a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="materiais" aria-labelledby="sec-mats">
+    <div class="container">
+      <h2 id="sec-mats">Materiais para baixar</h2>
+      <div class="grid cols-3" id="mats">
+        <article class="card" data-tags="sus direitos cartilha pdf">
+          <h3>Cartilha: Conheça seus direitos no SUS</h3>
+          <p class="muted">PDF oficial do Ministério da Saúde.</p>
+          <a class="pill" href="#" aria-label="Baixar cartilha SUS">// EDITAR LINK: PDF oficial</a>
+        </article>
+        <article class="card" data-tags="cadunico bolsa familia bpc mds pdf">
+          <h3>Guia CadÚnico / Bolsa Família</h3>
+          <p class="muted">Como se cadastrar e acessar benefícios.</p>
+          <a class="pill" href="#" aria-label="Baixar guia CadÚnico">// EDITAR LINK: PDF oficial</a>
+        </article>
+        <article class="card" data-tags="ods 1 pobreza onu pdf">
+          <h3>ODS 1 – Erradicação da Pobreza</h3>
+          <p class="muted">Documento base da Agenda 2030.</p>
+          <a class="pill" href="#" aria-label="Baixar ODS 1">// EDITAR LINK: PDF oficial</a>
+        </article>
+      </div>
+      <p style="margin-top:8px" class="muted">Substitua os links marcados como “// EDITAR LINK” pelos endereços oficiais quando disponíveis.</p>
+    </div>
+  </section>
+
+  <section id="duvidas" aria-labelledby="sec-faq">
+    <div class="container">
+      <h2 id="sec-faq">Perguntas frequentes</h2>
+      <details class="card">
+        <summary><strong>Quem tem direito ao Bolsa Família?</strong></summary>
+        <p>Famílias em situação de pobreza e extrema pobreza, conforme critérios federais. A porta de entrada é o <strong>CadÚnico</strong> via CRAS.</p>
+      </details>
+      <details class="card">
+        <summary><strong>Como faço o CadÚnico?</strong></summary>
+        <p>Procure o CRAS da sua região com documento e comprovante de residência. Um entrevistador social fará o cadastro.</p>
+      </details>
+      <details class="card">
+        <summary><strong>Onde buscar atendimento de saúde?</strong></summary>
+        <p>Na sua <strong>UBS de referência</strong>. Leve documento de identidade e o cartão SUS. Em urgência, procure UPA ou hospital.</p>
+      </details>
+      <details class="card">
+        <summary><strong>Como voltar a estudar pelo EJA?</strong></summary>
+        <p>Informe-se na Secretaria Municipal de Educação ou na escola referência para matrículas do EJA.</p>
+      </details>
+      <div class="notice" style="margin-top:10px">Informações oficiais devem ser confirmadas nos órgãos responsáveis. Não compartilhe dados pessoais com desconhecidos.</div>
+    </div>
+  </section>
+</main>
+
+<footer role="contentinfo">
+  <div class="container">
+    <p><strong>Projeto:</strong> Andressa Calistro — Universidade Cruzeiro do Sul.</p>
+    <p>Links úteis: <a href="#" aria-label="Prefeitura de Caxias do Sul">// EDITAR: Prefeitura</a> · <a href="#" aria-label="FAS/CRAS">// EDITAR: FAS/CRAS</a> · <a href="#" aria-label="MEC">// EDITAR: MEC</a> · <a href="#" aria-label="MDS">// EDITAR: MDS</a> · <a href="#" aria-label="Ministério da Saúde">// EDITAR: Ministério da Saúde</a> · <a href="#" aria-label="ONU Brasil">// EDITAR: ONU Brasil</a></p>
+    <small class="muted">Última atualização: <span id="lastUpdate"></span></small>
+  </div>
+</footer>
+
+<script>
+  // Busca simples
+  const q = document.getElementById('q');
+  const cards = [...document.querySelectorAll('#cards .card, #mats .card')];
+  q?.addEventListener('input', (e)=>{
+    const term = e.target.value.toLowerCase().trim();
+    cards.forEach(c=>{
+      const tags = (c.dataset.tags||'').toLowerCase();
+      const text = c.textContent.toLowerCase();
+      const show = !term || tags.includes(term) || text.includes(term);
+      c.style.display = show ? '' : 'none';
+    });
+  });
+
+  // Copiar contatos CRAS
+  document.getElementById('btn-copy')?.addEventListener('click', async ()=>{
+    const t = `CRAS Leste
+Endereço: Rua Júlia Gomes, 21 – Bairro Sagrada Família, Caxias do Sul/RS
+Telefone: (54) 3028-3955 | WhatsApp: (54) 98404-7309`;
+    try{
+      await navigator.clipboard.writeText(t);
+      alert('Contatos do CRAS copiados!');
+    }catch{
+      alert('Não foi possível copiar automaticamente. Selecione e copie manualmente.');
+    }
+  });
+
+  // Aviso se houver links "#"
+  const notice = document.getElementById('notice');
+  const anyHash = [...document.querySelectorAll('a')].some(a=>a.getAttribute('href')==='#');
+  if(anyHash && notice){ notice.hidden = false; }
+
+  // Alto contraste
+  const toggle = document.getElementById('toggle-contrast');
+  const apply = (on)=>{
+    document.body.style.filter = on ? 'contrast(1.2) saturate(1.1)' : '';
+    document.documentElement.style.scrollBehavior = 'smooth';
+    toggle.setAttribute('aria-pressed', String(on));
+    localStorage.setItem('contrast', on ? '1' : '0');
+  };
+  toggle?.addEventListener('click', ()=>apply(toggle.getAttribute('aria-pressed')!=='true'));
+  apply(localStorage.getItem('contrast')==='1');
+
+  // Data de atualização
+  document.getElementById('lastUpdate').textContent = new Date().toLocaleDateString('pt-BR');
+</script>
+</body>
+</html>
